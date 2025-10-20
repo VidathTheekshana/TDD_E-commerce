@@ -29,3 +29,12 @@ packages/
 *.trx
 *.coverage*
 .coverage
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+TestResults/
+.DS_Store
+*.trx
+
